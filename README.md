@@ -46,29 +46,51 @@ const aren = {
 
 ## 🎮 Projects
 
-<div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/Aren-19/css-mmr"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aren-19&repo=css-mmr&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&icon_color=C8A2FF&hide_border=true"/></a></td>
-<td><a href="https://github.com/Aren-19/cs-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aren-19&repo=cs-AI&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&icon_color=C8A2FF&hide_border=true"/></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Aren-19/css-mmr">🎯 css-mmr</a></h3>
+Shavit-compatible segmented/TAS movement recorder for CS:Source, with an in-game ImGui menu.
+<br/><br/>
+<img src="https://img.shields.io/badge/C%2B%2B-F5C2E7?style=flat-square&logo=cplusplus&logoColor=00599C"/>
+<img src="https://img.shields.io/badge/SourcePawn-E0B0FF?style=flat-square"/>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Aren-19/cs-AI">🤖 cs-AI</a></h3>
+A bot that learns to surf in CS:Source by practising a map on its own.
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-F5C2E7?style=flat-square&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/NumPy-E0B0FF?style=flat-square&logo=numpy&logoColor=013243"/>
+<img src="https://img.shields.io/badge/SourcePawn-C8A2FF?style=flat-square"/>
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Aren-19/yamanote-dynamics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aren-19&repo=yamanote-dynamics&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&icon_color=C8A2FF&hide_border=true"/></a></td>
-<td><a href="https://github.com/Aren-19/shavit-camangle"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aren-19&repo=shavit-camangle&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&icon_color=C8A2FF&hide_border=true"/></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Aren-19/yamanote-dynamics">🚆 yamanote-dynamics</a></h3>
+First-principles physics simulation of Tokyo's Yamanote Line, compared against the real timetable.
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-F5C2E7?style=flat-square&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/pytest-E0B0FF?style=flat-square&logo=pytest&logoColor=0A9EDC"/>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Aren-19/shavit-camangle">📐 shavit-camangle</a></h3>
+Small shavit plugin that rotates your camera to a set angle: sideways, backwards or custom.
+<br/><br/>
+<img src="https://img.shields.io/badge/SourcePawn-C8A2FF?style=flat-square"/>
+</td>
 </tr>
 </table>
-</div>
 
 <details open>
 <summary><h2>📊 Stats</h2></summary>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aren-19&show_icons=true&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&icon_color=C8A2FF&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aren-19&layout=compact&bg_color=1A1025&title_color=FF8FCB&text_color=F8D7EA&hide_border=true"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aren-19&theme=rose_pine"/>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Aren-19&background=1A1025&ring=FF8FCB&fire=FF8FCB&currStreakNum=F8D7EA&sideNums=F8D7EA&currStreakLabel=FF8FCB&sideLabels=C8A2FF&dates=C8A2FF&stroke=C8A2FF&hide_border=true"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aren-19&theme=rose_pine"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aren-19&theme=rose_pine"/>
   <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aren-19&bg_color=1A1025&color=F8D7EA&line=FF8FCB&point=C8A2FF&area=true&area_color=FF8FCB&title_color=FF8FCB&hide_border=true&custom_title=Contribution%20Graph"/>
+  <img src="https://streak-stats.demolab.com?user=Aren-19&background=191724&ring=FF8FCB&fire=FF8FCB&currStreakNum=F8D7EA&sideNums=F8D7EA&currStreakLabel=FF8FCB&sideLabels=C8A2FF&dates=C8A2FF&stroke=C8A2FF&hide_border=true"/>
 </div>
 
 </details>
