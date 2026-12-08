@@ -1,6 +1,6 @@
 <!-- Wavy banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Hi%2C%20I'm%20YOUR_NAME&fontSize=42&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Hi%2C%20I'm%20AREN&fontSize=42&fontAlignY=35" />
 </p>
 
 <!-- Animated typing line -->
