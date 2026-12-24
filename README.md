@@ -17,10 +17,10 @@
 
 I'm a student who learns by building things, mostly **game modding tools** for Counter-Strike: Source bhop and surf, plus some **game AI** and **physics simulation** projects on the side.
 
-- 🎯 Building **css-mmr**, a segmented/TAS movement recorder for CS:S
-- 🤖 Teaching a bot to surf on its own in **cs-AI**
-- 🚆 Simulated the Yamanote Line from first principles in **yamanote-dynamics**
-- 💬 Ask me about Source engine modding, SourceMod plugins, or bhop
+-  Building **css-mmr**, a segmented/TAS movement recorder for CS:S
+-  Teaching a bot to surf on its own in **cs-AI**
+-  Simulated the Yamanote Line from first principles in **yamanote-dynamics**
+-  Ask me about Source engine modding, SourceMod plugins, or bhop
 
 <br clear="right"/>
 
