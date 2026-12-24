@@ -49,14 +49,14 @@ const aren = {
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Aren-19/css-mmr">🎯 css-mmr</a></h3>
+<h3><a href="https://github.com/Aren-19/css-mmr"> css-mmr</a></h3>
 Shavit-compatible segmented/TAS movement recorder for CS:Source, with an in-game ImGui menu.
 <br/><br/>
 <img src="https://img.shields.io/badge/C%2B%2B-F5C2E7?style=flat-square&logo=cplusplus&logoColor=00599C"/>
 <img src="https://img.shields.io/badge/SourcePawn-E0B0FF?style=flat-square"/>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Aren-19/cs-AI">🤖 cs-AI</a></h3>
+<h3><a href="https://github.com/Aren-19/cs-AI"> cs-AI</a></h3>
 A bot that learns to surf in CS:Source by practising a map on its own.
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-F5C2E7?style=flat-square&logo=python&logoColor=3776AB"/>
@@ -66,14 +66,14 @@ A bot that learns to surf in CS:Source by practising a map on its own.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Aren-19/yamanote-dynamics">🚆 yamanote-dynamics</a></h3>
+<h3><a href="https://github.com/Aren-19/yamanote-dynamics"> yamanote-dynamics</a></h3>
 First-principles physics simulation of Tokyo's Yamanote Line, compared against the real timetable.
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-F5C2E7?style=flat-square&logo=python&logoColor=3776AB"/>
 <img src="https://img.shields.io/badge/pytest-E0B0FF?style=flat-square&logo=pytest&logoColor=0A9EDC"/>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Aren-19/shavit-camangle">📐 shavit-camangle</a></h3>
+<h3><a href="https://github.com/Aren-19/shavit-camangle"> shavit-camangle</a></h3>
 Small shavit plugin that rotates your camera to a set angle: sideways, backwards or custom.
 <br/><br/>
 <img src="https://img.shields.io/badge/SourcePawn-C8A2FF?style=flat-square"/>
